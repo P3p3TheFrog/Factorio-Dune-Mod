@@ -1,49 +1,53 @@
+# Factorio Dune Mod - The Spice Planet
+
+The Factory must grow, the spice must flow
+
 English translation yet to come.
 
 Eine kleine Mod die Arrakis und Spice zu Factorio hinzufügt.
+
 Nutze das seltene Erz um bessere Module, Raketenantriebe und vieles mehr zu bauen.
+
 Arrakis ist sehr ressourcenarm und stellt eine große Endgame Challenge dar.
 
 
-Changelog – Arrakis - Der Gewürzplanet (spice-planet)
+# Changelog – Arrakis - Der Gewürzplanet (spice-planet)
 
 Alle wichtigen Änderungen an der Mod Arrakis - Der Gewürzplanet (spice-planet) für Factorio 2.1 (Space Age & Quality).
 
-[0.5.14]
+### **[0.5.14]**
 
-Behoben
+Behoben:
 
 fuel_value für pure-spice-fuel ergänzt: Der Brennwert (fuel_value) von thruster-fuel (bzw. ein Fallback von 100kJ) wird nun auf pure-spice-fuel übertragen, sodass die Schubberechnung des Spice-Raketenantriebs in der Faktoripedia und im Spiel korrekt funktioniert und nicht mehr 0 N anzeigt.
 
 Oxidator-Brennwert abgesichert: Falls thruster-oxidizer keinen eigenen fuel_value definiert hat, wird 100kJ gesetzt.
 
-Geändert
+Geändert:
 
 10-fache Triebwerksleistung wiederhergestellt: Sowohl fluid_usage als auch effectivity in min_performance und max_performance des spice-thruster wurden wieder sauber auf Faktor 10 skaliert.
 
-[0.5.13]
+### [0.5.13]
 
-Geändert
-
+Geändert:
 Anpassung der effectivity-Skalierung: Die effectivity-Skalierung in min_performance und max_performance des spice-thruster wurde testweise auf Faktor 2 begrenzt (bei weiterhin 10-fachem fluid_usage), um einen möglichen Überlauf oder Clamping bei der Schubanzeige in der Faktoripedia auszuschließen.
 
-[0.5.12]
+### [0.5.12]
 
-Behoben
-
+Behoben:
 Fluid-Eigenschaften von pure-spice-fuel vervollständigt: max_temperature = 1000 und heat_capacity = "1kJ" wurden ergänzt.
 
 Prototyp-Bereinigung: Ungültige/eigene thrust-Felder aus min_performance und max_performance des spice-thruster wurden entfernt, da Factorio Space Age diese Felder in den Performance-Punkten nicht auswertet.
 
-[0.5.11]
+### [0.5.11]
 
-Geändert
+Geändert:
 
 Schub-Parameter beim Spice-Raketenantrieb: Explizite thrust-Werte (5990000000 bzw. 61000000000, entsprechend dem 10-fachen Basiswert) wurden zu min_performance und max_performance hinzugefügt.
 
-[0.5.1 – 0.5.10] – Spice-Raketenantrieb & Treibstoff-Produktion
+### [0.5.1 – 0.5.10] – Spice-Raketenantrieb & Treibstoff-Produktion
 
-Hinzugefügt
+Hinzugefügt:
 
 Spice-Raketenantrieb (spice-thruster): Hochleistungstriebwerk für Raumplattformen mit 10-fachem Schub im Vergleich zum Standard-Raketentriebwerk; nutzt pure-spice-fuel als Treibstoff und water als Oxidator.
 
@@ -53,9 +57,9 @@ Spice-Treibstoff-Fabrik (spice-fuel-factory): 3×3-Verarbeitungsgebäude, das pu
 
 Technologie (spice-thruster): Forschungszweig zum Freischalten der Spice-Treibstoff-Fabrik, des Treibstoffs und des Spice-Raketenantriebs.
 
-[0.4.0] – Tier-4-Module (Exklusiv auf Arrakis)
+### [0.4.0] – Tier-4-Module (Exklusiv auf Arrakis)
 
-Hinzugefügt
+Hinzugefügt:
 
 Vier neue Stufe-4-Module:
 
@@ -71,9 +75,9 @@ Standortbeschränkung (arrakis-crafting): Alle Tier-4-Module können ausschließ
 
 Technologie (arrakis-tier-4-modules): Eigene Forschung zum Freischalten der Tier-4-Module.
 
-[0.3.0] – Riesiger Erzförderer & Wasserversorgung
+### [0.3.0] – Riesiger Erzförderer & Wasserversorgung
 
-Hinzugefügt
+Hinzugefügt:
 
 Riesiger Erzförderer (giant-mining-drill): Massiver 8×8-Erzförderer mit großer Abbaufläche, hoher Abbaugeschwindigkeit und 8 Modulplätzen. Benötigt kontinuierlich Wasser (60/s bei Volllast) zum Betrieb.
 
@@ -81,9 +85,9 @@ Wasserbrunnen (water-well): 3×3-Anlage mit festem Rezept (water-well-pumping), 
 
 Seltene Wasserquellen (arrakis-rare-water): Winzige Wasserstellen auf Arrakis mit Laufzeit-Logik (control.lua), die maximal eine Offshore-Pumpe pro Wasserquelle erlaubt.
 
-[0.2.0] – Spice-Veredelung & Verarbeitungsgebäude
+### [0.2.0] – Spice-Veredelung & Verarbeitungsgebäude
 
-Hinzugefügt
+Hinzugefügt:
 
 Spice-Fabrik (spice-factory): 3×3-Verarbeitungsanlage für die Kategorie spice-processing.
 
@@ -97,9 +101,9 @@ Unreiner Spice (impure-spice) – 50 % Wahrscheinlichkeit
 
 Wüstensand (arrakis-sand) – 10 Einheiten als Nebenprodukt
 
-[0.1.0] – Erstveröffentlichung: Der Wüstenplanet Arrakis
+### [0.1.0] – Erstveröffentlichung: Der Wüstenplanet Arrakis
 
-Hinzugefügt
+Hinzugefügt:
 
 Neuer Planet (arrakis): Wüstenplanet im Sonnensystem mit eigenem Luftdruck (1200), Schwerkraft (12), Solarenergie (220 %) und Demolisher-Territorien.
 
