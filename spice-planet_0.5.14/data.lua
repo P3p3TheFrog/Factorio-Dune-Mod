@@ -1,0 +1,7 @@
+require("prototypes.tiles")
+require("prototypes.resource")
+require("prototypes.items")
+require("prototypes.entities")
+require("prototypes.recipes")
+require("prototypes.planet")
+require("prototypes.technology")

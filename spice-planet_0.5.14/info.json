@@ -1,0 +1,13 @@
+{
+  "name": "spice-planet",
+  "version": "0.5.14",
+  "title": "Arrakis - Der Gewürzplanet (Spice Planet)",
+  "author": "Factorio Modder",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0",
+    "space-age >= 2.1.0",
+    "quality >= 2.1.0"
+  ],
+  "description": "Fügt den Wüstenplaneten Arrakis mit Spice-Erz, Sand- und Spice-Veredelung, Tier-4-Modulen (nur auf Arrakis herstellbar), Spice-Raketenantrieb (10x Schub, verbraucht Reinen Spice), Wasserbrunnen (3x3), Spice-Fabrik (3x3), Spice-Treibstoff-Fabrik (3x3) und dem Riesigen Erzförderer (8x8) hinzu."
+}
