@@ -1,5 +1,7 @@
 # Factorio Dune Mod - The Spice Planet
 
+![alt text](https://github.com/P3p3TheFrog/Factorio-Dune-Mod/blob/main/a501e6b1-f7d5-4ad2-bf44-8ac624fae9dc.webp)
+
 The Factory must grow, the spice must flow
 
 English translation yet to come.
